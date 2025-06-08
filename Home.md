@@ -1,0 +1,1 @@
+Go to the official [Wandering Traders Mod Wiki]( https://wandering-traders-mod.fandom.com/wiki/Wandering_Traders_Mod_Wiki)
